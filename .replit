@@ -1,5 +1,6 @@
+modules = ["php-8.2", "nix"]
 [nix]
-channel = "stable-22_11"
+channel = "stable-25_05"
 
 [deployment]
 run = ["sh", "-c", "cd public && php -S 0.0.0.0:8080"]
