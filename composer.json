@@ -1,0 +1,14 @@
+{
+    "name": "ecommerce/php-app",
+    "description": "Simple PHP eCommerce application",
+    "require": {
+        "php": ">=7.4",
+        "mongodb/mongodb": "^1.15",
+        "firebase/php-jwt": "^6.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
